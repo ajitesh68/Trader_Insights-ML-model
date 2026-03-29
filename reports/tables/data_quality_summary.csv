@@ -1,0 +1,3 @@
+dataset,rows,columns,duplicates,missing_values,date_min,date_max
+fear_greed_index,2644,5,0,0,2018-02-01,2025-05-02
+historical_data,77840,17,0,1,2023-12-05,2025-05-01
